@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import re
 from dataclasses import asdict, dataclass
 from pathlib import Path
@@ -35,25 +36,29 @@ def read_json(path: Path) -> dict[str, Any]:
             data = stream.read(MAX_BYTES + 1)
         if len(data) > MAX_BYTES:
             raise CaptureError(f"input exceeds {MAX_BYTES} bytes")
+        # Use one encoding and one text representation for the depth scan and
+        # JSON parser. json.loads(bytes) otherwise also accepts UTF-16/32,
+        # whose escaped quotes can be interpreted differently by a byte scan.
+        source = data.decode("utf-8-sig")
         depth, quoted, escaped = 0, False, False
-        for char in data:
+        for char in source:
             if quoted:
                 if escaped:
                     escaped = False
-                elif char == 92:
+                elif char == "\\":
                     escaped = True
-                elif char == 34:
+                elif char == '"':
                     quoted = False
-            elif char == 34:
+            elif char == '"':
                 quoted = True
-            elif char in (91, 123):
+            elif char in "[{":
                 depth += 1
                 if depth > MAX_DEPTH:
                     raise CaptureError(f"JSON nesting exceeds {MAX_DEPTH} levels")
-            elif char in (93, 125):
+            elif char in "]}":
                 depth -= 1
-        obj = json.loads(data, object_pairs_hook=_pairs,
-                         parse_constant=lambda token: _invalid_constant(token))
+        obj = json.loads(source, object_pairs_hook=_pairs, parse_float=_finite_float,
+                         parse_constant=_invalid_constant)
         if type(obj) is not dict:
             raise CaptureError("top-level JSON value must be an object")
         return obj
@@ -65,6 +70,13 @@ def read_json(path: Path) -> dict[str, Any]:
 
 def _invalid_constant(token: str) -> None:
     raise CaptureError(f"non-finite JSON number: {token}")
+
+
+def _finite_float(token: str) -> float:
+    number = float(token)
+    if not math.isfinite(number):
+        raise CaptureError("JSON number exceeds finite floating-point range")
+    return number
 
 
 def sha256_file(path: Path) -> str:

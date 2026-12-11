@@ -1,0 +1,91 @@
+test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) ... 
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16') ... FAIL
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16-le') ... FAIL
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16-be') ... FAIL
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32') ... FAIL
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32-le') ... FAIL
+  test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32-be') ... FAIL
+test_exact_byte_boundary (test_capture_boundaries.CaptureBoundaryTests.test_exact_byte_boundary) ... ok
+test_exact_depth_boundary (test_capture_boundaries.CaptureBoundaryTests.test_exact_depth_boundary) ... ok
+test_five_field_permutations_agree_with_independent_byte_decoder (test_capture_boundaries.CaptureBoundaryTests.test_five_field_permutations_agree_with_independent_byte_decoder) ... ok
+test_numeric_overflow_cannot_enter_as_infinity (test_capture_boundaries.CaptureBoundaryTests.test_numeric_overflow_cannot_enter_as_infinity) ... 
+  test_numeric_overflow_cannot_enter_as_infinity (test_capture_boundaries.CaptureBoundaryTests.test_numeric_overflow_cannot_enter_as_infinity) (number='1e309') ... FAIL
+  test_numeric_overflow_cannot_enter_as_infinity (test_capture_boundaries.CaptureBoundaryTests.test_numeric_overflow_cannot_enter_as_infinity) (number='-1e309') ... FAIL
+test_utf8_bom_unicode_and_escaped_syntax_are_preserved (test_capture_boundaries.CaptureBoundaryTests.test_utf8_bom_unicode_and_escaped_syntax_are_preserved) ... ok
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16-le')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-16-be')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32-le')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_alternate_encodings_cannot_bypass_the_depth_limit (test_capture_boundaries.CaptureBoundaryTests.test_alternate_encodings_cannot_bypass_the_depth_limit) (encoding='utf-32-be')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 31, in test_alternate_encodings_cannot_bypass_the_depth_limit
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_numeric_overflow_cannot_enter_as_infinity (test_capture_boundaries.CaptureBoundaryTests.test_numeric_overflow_cannot_enter_as_infinity) (number='1e309')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 38, in test_numeric_overflow_cannot_enter_as_infinity
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+======================================================================
+FAIL: test_numeric_overflow_cannot_enter_as_infinity (test_capture_boundaries.CaptureBoundaryTests.test_numeric_overflow_cannot_enter_as_infinity) (number='-1e309')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_capture_boundaries.py", line 38, in test_numeric_overflow_cannot_enter_as_infinity
+    with self.assertRaises(CaptureError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.060s
+
+FAILED (failures=8)

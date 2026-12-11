@@ -1,0 +1,16 @@
+{
+  "base_commit": "187455c987d7eb031e5c11114c484397063ce021",
+  "contracts_sha256": "a3370331e2e1312e786ffa489a9179c5711a4a7d2b62f665b15bfa59cf29ea09",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_capture_boundaries.py",
+    "-v"
+  ],
+  "exit_code": 1
+}

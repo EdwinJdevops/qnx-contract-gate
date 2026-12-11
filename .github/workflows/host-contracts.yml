@@ -40,6 +40,21 @@ jobs:
                   raise SystemExit(f'Source manifest mismatch: {name}')
           print(f'Verified {len(manifest)} source/evidence fingerprints')
           PY
+      - name: Exercise matrix boundaries and negative controls
+        shell: bash
+        run: |
+          python3 -m experiments.bonus_stress --out artifacts/ci-bonus
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          results = json.loads(Path('artifacts/ci-bonus/summary.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Bonus schema boundary verification\n\n')
+              summary.write(f"{results['pairs_per_case']} pairs per case; {results['fields_per_contract']} fields per contract.\n\n")
+              for case in results['cases']:
+                  summary.write(f"- {case['case']}: {case['verdict_counts']}; exit {case['exit_code']}\n")
+              summary.write('\nSchema fixtures only; native QNX validation remains open.\n')
+          PY
       - name: Run compiler-backed tests
         shell: bash
         run: |

@@ -28,4 +28,6 @@ Immediate native gate: install/activate SDP 8, establish a permitted target path
 
 Host reliability review: 47 tests pass after reproducing and fixing three process-runner failures. This does not close the native, commercial, video or submission gates. Historical evidence under `host-20261204` remains the 0.1.0 checkpoint; current review evidence is under `review-20261211`.
 
+The subsequent 0.1.2 boundary review has 53 passing tests and closes two reproduced input-parser defects. It additionally checks every permutation of a five-byte test contract and three 256-pair, 128-field schema matrices. See [the bounded scope and raw evidence](bonus-validation.md). These results do not close the QNX SDK/runtime or external-customer gates.
+
 After the native gate, prioritize one useful external adapter and a real QNX engineer's reproduction over extra dashboards or speculative features. Do not send outreach or publish unreviewed claims without the user's authorization.

@@ -1,0 +1,34 @@
+{
+  "base_commit": "187455c987d7eb031e5c11114c484397063ce021",
+  "contracts_sha256": "da43a2f60e992ee95b49ef6b09c96065ef9f1fc95091a54b4c8f4d7b93735f3a",
+  "customer_demand_verified": false,
+  "field_permutations_checked": 120,
+  "matrix_cases": [
+    {
+      "case": "positive",
+      "exit_code": 0,
+      "verdict_counts": {
+        "compatible": 256
+      }
+    },
+    {
+      "case": "unit-change",
+      "exit_code": 3,
+      "verdict_counts": {
+        "compatible": 240,
+        "incompatible": 16
+      }
+    },
+    {
+      "case": "native-evidence-missing",
+      "exit_code": 4,
+      "verdict_counts": {
+        "unknown": 256
+      }
+    }
+  ],
+  "native_qnx_verified": false,
+  "pre_fix_subcases_failed": 8,
+  "tests_passed": 53,
+  "version": "0.1.2"
+}

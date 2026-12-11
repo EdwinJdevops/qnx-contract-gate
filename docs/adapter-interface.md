@@ -19,3 +19,5 @@ The probe obtains the actual C field type with `_Generic` and computes `sizeof`,
 Headers and compiler executables are trusted build inputs. Build records hash the primary adapter and probe; they do not capture a complete dependency closure. A lying adapter, forged capture, compromised compiler or forged build record is not detected by these hashes. Semantic equivalence beyond declared field names and units is not proven.
 
 Capture schema validation rejects unknown keys, duplicate field names, overlapping fields, impossible widths, out-of-bounds offsets, inconsistent command hints and contradictory platform claims. Extra bytes used for structure padding are permitted and not interpreted as additional fields.
+
+Write JSON captures as UTF-8. An optional UTF-8 byte-order mark is supported. Other encodings and non-finite numeric results are rejected before schema validation.

@@ -70,6 +70,14 @@ See [the adapter interface](docs/adapter-interface.md), [readiness record](docs/
 
 Version 0.1.1 fixes live output-limit enforcement and child-process cleanup. The three new regressions fail against 0.1.0 and pass after the fix. See the [11 December review](docs/review-2026-12-11.md) and the [commercial validation decision](docs/commercial-validation.md). This change does not establish native QNX validation or customer demand.
 
+Version 0.1.2 fixes two input-parser defects found by the [bonus boundary tests](docs/bonus-validation.md). JSON inputs require UTF-8, with an optional UTF-8 BOM. The 53-test suite includes 120 field-permutation cases. Run the separate 16-by-16, 128-field schema experiment with:
+
+```bash
+python3 -m experiments.bonus_stress --out artifacts/bonus-stress
+```
+
+The experiment checks matching contracts, a declared-unit mismatch and the default rejection of insufficient native evidence. Its schema-only fixtures are not target measurements or a throughput benchmark.
+
 ## Supported scope and limits
 
 - One explicitly described fixed-layout payload per capture; initial focus is an in-place request/reply structure.
