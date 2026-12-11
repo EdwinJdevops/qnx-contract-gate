@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_process_runner.py",
+    "-v"
+  ],
+  "exit_code": 1,
+  "workflow_sha256": "c2498e904a87780e640c246969b8f8c625311ebea8ccb3d934be533422c2b679"
+}

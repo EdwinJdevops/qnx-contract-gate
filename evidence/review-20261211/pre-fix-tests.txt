@@ -1,0 +1,57 @@
+test_output_limit_interrupts_a_command_before_its_timeout (test_process_runner.ProcessRunnerTests.test_output_limit_interrupts_a_command_before_its_timeout) ... FAIL
+test_success_cleans_up_descendants_that_closed_output (test_process_runner.ProcessRunnerTests.test_success_cleans_up_descendants_that_closed_output) ... FAIL
+test_timeout_covers_descendant_that_keeps_output_open (test_process_runner.ProcessRunnerTests.test_timeout_covers_descendant_that_keeps_output_open) ... FAIL
+
+======================================================================
+FAIL: test_output_limit_interrupts_a_command_before_its_timeout (test_process_runner.ProcessRunnerTests.test_output_limit_interrupts_a_command_before_its_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/qnx_contract_gate/workflow.py", line 41, in run
+    code = process.wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 2045, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3', '-c', "import os, time; os.write(1, b'x' * 131072); time.sleep(30)"]' timed out after 2 seconds
+
+The above exception was the direct cause of the following exception:
+
+qnx_contract_gate.contracts.CaptureError: python3 exceeded 2s
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 19, in test_output_limit_interrupts_a_command_before_its_timeout
+    with self.assertRaisesRegex(CaptureError, "output exceeds 4096 bytes"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "output exceeds 4096 bytes" does not match "python3 exceeded 2s"
+
+======================================================================
+FAIL: test_success_cleans_up_descendants_that_closed_output (test_process_runner.ProcessRunnerTests.test_success_cleans_up_descendants_that_closed_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 67, in test_success_cleans_up_descendants_that_closed_output
+    self.check_child_cleanup(inherit_output=False)
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 54, in check_child_cleanup
+    self.assert_child_stopped(int(pidfile.read_text()))
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 33, in assert_child_stopped
+    self.fail(f"child process {pid} is still running")
+AssertionError: child process 9 is still running
+
+======================================================================
+FAIL: test_timeout_covers_descendant_that_keeps_output_open (test_process_runner.ProcessRunnerTests.test_timeout_covers_descendant_that_keeps_output_open)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 64, in test_timeout_covers_descendant_that_keeps_output_open
+    self.check_child_cleanup(inherit_output=True)
+  File "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/tests/test_process_runner.py", line 49, in check_child_cleanup
+    with self.assertRaisesRegex(CaptureError, "exceeded 1s"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: CaptureError not raised
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.088s
+
+FAILED (failures=3)

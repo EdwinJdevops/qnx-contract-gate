@@ -1,0 +1,316 @@
+{
+  "comparisons": [
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [],
+      "receiver": "v1",
+      "sender": "v1",
+      "verdict": "compatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.channel.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 4,
+          "sender": 0,
+          "severity": "incompatible"
+        },
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 0,
+          "sender": 4,
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "reordered",
+      "sender": "v1",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [],
+      "receiver": "repaired",
+      "sender": "v1",
+      "verdict": "compatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.channel.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 0,
+          "sender": 4,
+          "severity": "incompatible"
+        },
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 4,
+          "sender": 0,
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "v1",
+      "sender": "reordered",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [],
+      "receiver": "reordered",
+      "sender": "reordered",
+      "verdict": "compatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.channel.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 0,
+          "sender": 4,
+          "severity": "incompatible"
+        },
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 4,
+          "sender": 0,
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "repaired",
+      "sender": "reordered",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [],
+      "receiver": "v1",
+      "sender": "repaired",
+      "verdict": "compatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.channel.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 4,
+          "sender": 0,
+          "severity": "incompatible"
+        },
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.offset",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": 0,
+          "sender": 4,
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "reordered",
+      "sender": "repaired",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [],
+      "receiver": "repaired",
+      "sender": "repaired",
+      "verdict": "compatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.type",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": "i32",
+          "sender": "u32",
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "signed",
+      "sender": "v1",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_changed",
+          "location": "fields.setpoint.unit",
+          "reason": "This field has a different declared representation or unit.",
+          "receiver": "millivolts",
+          "sender": "raw-units",
+          "severity": "incompatible"
+        }
+      ],
+      "receiver": "units",
+      "sender": "v1",
+      "verdict": "incompatible"
+    },
+    {
+      "evidence": "host-memory-fixture",
+      "findings": [
+        {
+          "code": "field_metadata_missing",
+          "location": "fields.setpoint.unit",
+          "reason": "Missing semantic/type metadata cannot establish compatibility.",
+          "receiver": null,
+          "sender": "raw-units",
+          "severity": "unknown"
+        }
+      ],
+      "receiver": "unknown",
+      "sender": "v1",
+      "verdict": "unknown"
+    }
+  ],
+  "expectations_met": 12,
+  "native_qnx_verified": false,
+  "observations": [
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": true,
+      "observed": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "receiver": "v1",
+      "sender": "v1",
+      "wire_hex": "0200000007000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": false,
+      "observed": {
+        "channel": 7,
+        "setpoint": 2
+      },
+      "receiver": "reordered",
+      "sender": "v1",
+      "wire_hex": "0200000007000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": true,
+      "observed": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "receiver": "repaired",
+      "sender": "v1",
+      "wire_hex": "0200000007000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": false,
+      "observed": {
+        "channel": 7,
+        "setpoint": 2
+      },
+      "receiver": "v1",
+      "sender": "reordered",
+      "wire_hex": "0700000002000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": true,
+      "observed": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "receiver": "reordered",
+      "sender": "reordered",
+      "wire_hex": "0700000002000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": false,
+      "observed": {
+        "channel": 7,
+        "setpoint": 2
+      },
+      "receiver": "repaired",
+      "sender": "reordered",
+      "wire_hex": "0700000002000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": true,
+      "observed": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "receiver": "v1",
+      "sender": "repaired",
+      "wire_hex": "0200000007000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": false,
+      "observed": {
+        "channel": 7,
+        "setpoint": 2
+      },
+      "receiver": "reordered",
+      "sender": "repaired",
+      "wire_hex": "0200000007000000"
+    },
+    {
+      "intended": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "matches_intent": true,
+      "observed": {
+        "channel": 2,
+        "setpoint": 7
+      },
+      "receiver": "repaired",
+      "sender": "repaired",
+      "wire_hex": "0200000007000000"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Host compiler and memory-layout fixtures only. No QNX compilation, IPC, driver or target execution.",
+  "title": "QNX Contract Gate: host fixture evidence"
+}

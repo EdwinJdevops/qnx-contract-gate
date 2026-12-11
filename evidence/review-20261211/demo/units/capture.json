@@ -1,0 +1,47 @@
+{
+  "build": {
+    "binary_sha256": "8d45e807e95836ee62a31ea1be6dee99230f4d62253c75d22300dde3ab30e6e1",
+    "compiler_version": "x86_64-linux-gnu-gcc-14 (Debian 14.2.0-19) 14.2.0",
+    "header_sha256": "9a3cd388352f821dae6d1b48282050f0fac580d3f7fc1ebb04dea7edccc3db4e",
+    "mode": "fixture",
+    "source_sha256": "91bd5e4ebba42b7ecd5771765894cc33b4472c072e082df6f21884d0eeefbf16",
+    "variant": null
+  },
+  "compiler": "14.2.0",
+  "contract": "qcg.simulated-controller.apply",
+  "layout": {
+    "alignment": 4,
+    "fields": [
+      {
+        "name": "channel",
+        "offset": 0,
+        "size": 4,
+        "type": "u32",
+        "unit": "channel-id"
+      },
+      {
+        "name": "setpoint",
+        "offset": 4,
+        "size": 4,
+        "type": "u32",
+        "unit": "millivolts"
+      }
+    ],
+    "size": 8
+  },
+  "revision": "v2-units",
+  "schema_version": 1,
+  "target": {
+    "byte_order": "little",
+    "machine": "x86_64",
+    "os": "Linux",
+    "qnx": false,
+    "release": "6.18.64"
+  },
+  "transport": {
+    "dcmd": null,
+    "direction": "tofrom",
+    "kind": "memory-fixture",
+    "operation": "apply"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "code_sha256": {
+    "fixtures/reordered/protocol.h": "dd9cdce0fd4492ba24f7e2d421f924cc8f82fb2315dba532245b55fa4da87b9b",
+    "fixtures/repaired/protocol.h": "0400c296a7c742e84b5984c6a5f8ff2730fcc7b540b24b75ea5a64a44ce0b77a",
+    "fixtures/signed/protocol.h": "9011e1c9dec7f77a0a58880d5812a8776741a69b033359aea25dbe9ca6d81a30",
+    "fixtures/units/protocol.h": "9a3cd388352f821dae6d1b48282050f0fac580d3f7fc1ebb04dea7edccc3db4e",
+    "fixtures/unknown/protocol.h": "7161488a2a8a88d1c393d27b3f217dbaa7606cd66531ce32e7333a9a0f4a4c7c",
+    "fixtures/v1/protocol.h": "72ecaaf9064bf523793ad0f953f0fd177c12214aed46a225a3fd109dcf6d6af0",
+    "native/probe.c": "91bd5e4ebba42b7ecd5771765894cc33b4472c072e082df6f21884d0eeefbf16",
+    "native/roundtrip.c": "55ceb5290f7ccded2885d6afd9415eafa477ed8999e9c027a4955f304b3ebc68",
+    "qnx_contract_gate/__init__.py": "7d8f6d18291073a542370d2b1959926b47034cbc323b6adb37d6eb26375c4a25",
+    "qnx_contract_gate/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "qnx_contract_gate/cli.py": "4c7e7220ac2ec9bfccc6a64ffb5e98759241096dccbf55e0c91cc83a8e736273",
+    "qnx_contract_gate/contracts.py": "a3370331e2e1312e786ffa489a9179c5711a4a7d2b62f665b15bfa59cf29ea09",
+    "qnx_contract_gate/report.py": "9daf30ecdf6cba3801c9f6f42f3749ee411322426e6a179409b6744b57b0bec8",
+    "qnx_contract_gate/workflow.py": "c569f9f95683a267b5a3701b1537beaa7535df995297f1882a67182520f578d2",
+    "tests/test_contracts.py": "10051b79d9dfcda701717ebf3a14aea28a541b7600fe1b1a508a516354279f99",
+    "tests/test_process_runner.py": "f65898428c82f709e60818d70e38eec7f08347e6585d17c0d46ea232c78c249e",
+    "tests/test_workflow.py": "df461a36273a0cc3a5188e77a0d5796610526b0505b36cf7c2318291724bd6cd"
+  },
+  "commercial_demand_verified": false,
+  "date": "2026-12-11",
+  "demo_expectations_met": 12,
+  "live_devctl_verified": false,
+  "observed_roundtrips": 9,
+  "pre_fix_regressions_failed": 3,
+  "qnx_compilation_verified": false,
+  "qnx_runtime_verified": false,
+  "tests_passed": 47,
+  "version": "0.1.1"
+}

@@ -1,0 +1,26 @@
+{
+  "binary_sha256": "1cf7c65f82ff2ceba91906a3b3b5db2595375a0a935ec460fc6fe7351e700ba3",
+  "command": [
+    "/usr/bin/x86_64-linux-gnu-gcc-14",
+    "-DQCG_FIXTURE=1",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I",
+    "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/evidence/review-20261211/demo/unknown",
+    "-I",
+    "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/unknown",
+    "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/evidence/review-20261211/demo/unknown/probe.c",
+    "-o",
+    "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/evidence/review-20261211/demo/unknown/probe"
+  ],
+  "compiler_path": "/usr/bin/x86_64-linux-gnu-gcc-14",
+  "compiler_version": "x86_64-linux-gnu-gcc-14 (Debian 14.2.0-19) 14.2.0",
+  "header_sha256": "7161488a2a8a88d1c393d27b3f217dbaa7606cd66531ce32e7333a9a0f4a4c7c",
+  "mode": "fixture",
+  "record_scope": "Primary probe and adapter hashes only; SDK/transitive includes are not attested.",
+  "schema_version": 1,
+  "source_sha256": "91bd5e4ebba42b7ecd5771765894cc33b4472c072e082df6f21884d0eeefbf16",
+  "variant": null
+}

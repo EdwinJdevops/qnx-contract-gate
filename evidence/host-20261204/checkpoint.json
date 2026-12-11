@@ -1,0 +1,15 @@
+{
+  "checkpoint": "0.1.0",
+  "date": "2026-12-04",
+  "host_tests_passed": 44,
+  "demo_expectations_met": 12,
+  "observed_roundtrips": 9,
+  "native_qnx_compilation_verified": false,
+  "native_qnx_runtime_verified": false,
+  "live_devctl_integration_verified": false,
+  "customer_demand_verified": false,
+  "public_repository_created": false,
+  "video_uploaded": false,
+  "submission_completed": false,
+  "qnx_account_status": "User reported not yet / unsure; signup page prepared, no account created by agent."
+}
