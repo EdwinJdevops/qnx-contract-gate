@@ -1,4 +1,4 @@
-# Submission readiness, 11 December 2026
+# Submission readiness, 14 December 2026
 
 This file records evidence status, not a promise of eligibility or an award.
 
@@ -18,7 +18,7 @@ This file records evidence status, not a promise of eligibility or an award.
 | Selected category and completed form | No signed-in Devpost form inspected this turn. | Open. |
 | Bonus codelab | Host codelab included. | Native QNX tutorial validation still needed before bonus claim. |
 
-The [official rules](https://qnx.devpost.com/rules) and [submission guidance](https://qnx.devpost.com/updates/47608-avoid-these-common-submission-mistakes) remain authoritative. Do not describe all criteria as satisfied while the native proof, public repository, video and submission are open.
+The [official rules](https://qnx.devpost.com/rules) remain authoritative. The previously recorded submission-update URL could not be fetched on 14 December; do not rely on it as newly verified guidance. The public repository is available, but native proof, public video and final submission remain open. See the [current preflight](preflight-2026-12-14.md), [form copy](submission.md) and [recording sequence](demo-recording.md).
 
 The official deadline rechecked on 11 December is **15 December 2026, 2 p.m. EST / 8 p.m. Africa/Lagos**. This is not an 11 December submission deadline.
 

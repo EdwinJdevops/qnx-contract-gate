@@ -78,6 +78,8 @@ python3 -m experiments.bonus_stress --out artifacts/bonus-stress
 
 The experiment checks matching contracts, a declared-unit mismatch and the default rejection of insufficient native evidence. Its schema-only fixtures are not target measurements or a throughput benchmark.
 
+Version 0.1.3 adds a 64-digit decimal integer parsing limit independent of Python's global setting. The current suite has 55 tests. The [14 December preflight](docs/preflight-2026-12-14.md) records the reproduced gap, 169 shape mutations and bounded UBSan checks of six host fixtures. Run `python3 -m experiments.preflight_audit --out artifacts/preflight`. [Submission copy](docs/submission.md) and a [recording sequence](docs/demo-recording.md) are prepared; neither is a completed entry or public video.
+
 ## Supported scope and limits
 
 - One explicitly described fixed-layout payload per capture; initial focus is an in-place request/reply structure.

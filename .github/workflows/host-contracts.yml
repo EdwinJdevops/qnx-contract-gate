@@ -61,6 +61,10 @@ jobs:
           python3 --version
           gcc --version
           python3 -m unittest discover -s tests -v
+      - name: Check malformed capture shapes and C fixture undefined behavior
+        shell: bash
+        run: |
+          python3 -m experiments.preflight_audit --out artifacts/ci-preflight
       - name: Run the host fixture demonstration
         shell: bash
         run: |

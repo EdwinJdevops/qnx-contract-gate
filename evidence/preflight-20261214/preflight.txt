@@ -1,0 +1,7 @@
+{
+  "mutation_cases": 169,
+  "invalid_shapes_rejected": 167,
+  "missing_unit_cases_unknown": 2,
+  "ubsan_fixtures": 6,
+  "native_qnx_verified": false
+}

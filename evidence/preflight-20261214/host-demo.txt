@@ -1,0 +1,5 @@
+{
+  "expectations_met": 12,
+  "native_qnx_verified": false,
+  "report": "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/artifacts/demo-20261214/report.html"
+}

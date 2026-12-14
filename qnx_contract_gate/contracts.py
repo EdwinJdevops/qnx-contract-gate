@@ -13,6 +13,7 @@ from typing import Any
 MAX_BYTES = 1_048_576
 MAX_FIELDS = 128
 MAX_DEPTH = 16
+MAX_INTEGER_DIGITS = 64
 TYPES = {f"{kind}{bits}": bits // 8 for kind in ("u", "i") for bits in (8, 16, 32, 64)}
 EXITS = {"compatible": 0, "incompatible": 3, "unknown": 4}
 
@@ -57,7 +58,7 @@ def read_json(path: Path) -> dict[str, Any]:
                     raise CaptureError(f"JSON nesting exceeds {MAX_DEPTH} levels")
             elif char in "]}":
                 depth -= 1
-        obj = json.loads(source, object_pairs_hook=_pairs, parse_float=_finite_float,
+        obj = json.loads(source, object_pairs_hook=_pairs, parse_int=_bounded_integer, parse_float=_finite_float,
                          parse_constant=_invalid_constant)
         if type(obj) is not dict:
             raise CaptureError("top-level JSON value must be an object")
@@ -70,6 +71,15 @@ def read_json(path: Path) -> dict[str, Any]:
 
 def _invalid_constant(token: str) -> None:
     raise CaptureError(f"non-finite JSON number: {token}")
+
+
+def _bounded_integer(token: str) -> int:
+    # Bound work before decimal conversion, independently of an operator's
+    # Python-wide int_max_str_digits setting. All schema integers fit well
+    # below this limit; field-specific range checks still apply afterward.
+    if len(token.removeprefix("-")) > MAX_INTEGER_DIGITS:
+        raise CaptureError(f"JSON integer exceeds {MAX_INTEGER_DIGITS} decimal digits")
+    return int(token)
 
 
 def _finite_float(token: str) -> float:

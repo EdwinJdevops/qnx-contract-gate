@@ -1,0 +1,272 @@
+{
+  "mutations": {
+    "cases": 169,
+    "invalid_shapes_rejected": 167,
+    "supported_missing_units_return_unknown": [
+      [
+        "layout",
+        "fields",
+        0,
+        "unit"
+      ],
+      [
+        "layout",
+        "fields",
+        1,
+        "unit"
+      ]
+    ],
+    "unexpected_exceptions": 0
+  },
+  "native_qnx_verified": false,
+  "python": "3.12.16",
+  "schema_version": 1,
+  "system": "Linux",
+  "ubsan": {
+    "cases": [
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/v1",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/v1/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/v1",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/v1/roundtrip"
+          ]
+        ],
+        "fixture": "v1",
+        "header_sha256": "72ecaaf9064bf523793ad0f953f0fd177c12214aed46a225a3fd109dcf6d6af0",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      },
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/reordered",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/reordered/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/reordered",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/reordered/roundtrip"
+          ]
+        ],
+        "fixture": "reordered",
+        "header_sha256": "dd9cdce0fd4492ba24f7e2d421f924cc8f82fb2315dba532245b55fa4da87b9b",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      },
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/repaired",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/repaired/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/repaired",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/repaired/roundtrip"
+          ]
+        ],
+        "fixture": "repaired",
+        "header_sha256": "0400c296a7c742e84b5984c6a5f8ff2730fcc7b540b24b75ea5a64a44ce0b77a",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      },
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/signed",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/signed/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/signed",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/signed/roundtrip"
+          ]
+        ],
+        "fixture": "signed",
+        "header_sha256": "9011e1c9dec7f77a0a58880d5812a8776741a69b033359aea25dbe9ca6d81a30",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      },
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/units",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/units/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/units",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/units/roundtrip"
+          ]
+        ],
+        "fixture": "units",
+        "header_sha256": "9a3cd388352f821dae6d1b48282050f0fac580d3f7fc1ebb04dea7edccc3db4e",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      },
+      {
+        "commands": [
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/unknown",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/probe.c",
+            "-o",
+            "/tmp/tmprvcd05yy/unknown/probe"
+          ],
+          [
+            "/usr/bin/gcc",
+            "-std=c11",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-DQCG_FIXTURE=1",
+            "-fsanitize=undefined",
+            "-fno-sanitize-recover=all",
+            "-I",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/fixtures/unknown",
+            "/workspace/scratch/230c4db0ecf7/qnx-contract-gate/native/roundtrip.c",
+            "-o",
+            "/tmp/tmprvcd05yy/unknown/roundtrip"
+          ]
+        ],
+        "fixture": "unknown",
+        "header_sha256": "7161488a2a8a88d1c393d27b3f217dbaa7606cd66531ce32e7333a9a0f4a4c7c",
+        "malformed_hex_rejected": 5,
+        "valid_decode_cases": 5
+      }
+    ],
+    "compiler_version": "gcc (Debian 14.2.0-19) 14.2.0",
+    "instrumentation": [
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-DQCG_FIXTURE=1",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all"
+    ],
+    "scope": "No UBSan diagnostics in this bounded host corpus; not proof of absence of undefined behavior.",
+    "source_sha256": {
+      "probe.c": "91bd5e4ebba42b7ecd5771765894cc33b4472c072e082df6f21884d0eeefbf16",
+      "roundtrip.c": "55ceb5290f7ccded2885d6afd9415eafa477ed8999e9c027a4955f304b3ebc68"
+    }
+  }
+}
